@@ -1,0 +1,1 @@
+The customer ads will be displayed here.
